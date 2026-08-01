@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent-color: #06b6d4;
+  --accent-hover: #0891b2;
+  --accent-light: #22d3ee;
+  --accent-dark: #0e7490;
+  --accent-soft: rgba(6, 182, 212, 0.12);
+  --accent-soft-hover: rgba(6, 182, 212, 0.22);
+  --accent-border: rgba(6, 182, 212, 0.35);
+  --accent-glow: 0 4px 20px rgba(6, 182, 212, 0.25);
+  --accent-text: #ffffff;
+}
+
+@layer utilities {
+  .bg-accent {
+    background-color: var(--accent-color) !important;
+  }
+  .bg-accent-hover:hover {
+    background-color: var(--accent-hover) !important;
+  }
+  .text-accent {
+    color: var(--accent-color) !important;
+  }
+  .border-accent {
+    border-color: var(--accent-color) !important;
+  }
+  .border-accent-soft {
+    border-color: var(--accent-border) !important;
+  }
+  .bg-accent-soft {
+    background-color: var(--accent-soft) !important;
+  }
+  .bg-accent-soft-hover:hover {
+    background-color: var(--accent-soft-hover) !important;
+  }
+  .ring-accent:focus, .focus-accent:focus {
+    border-color: var(--accent-color) !important;
+    box-shadow: 0 0 0 2px var(--accent-border) !important;
+  }
+  .fill-accent {
+    fill: var(--accent-color) !important;
+  }
+  .stroke-accent {
+    stroke: var(--accent-color) !important;
+  }
+  .accent-glow {
+    box-shadow: var(--accent-glow) !important;
+  }
+
+  .neon-border-cyan {
+    box-shadow: var(--accent-glow), inset 0 0 10px var(--accent-soft);
+    border: 1px solid var(--accent-border);
+  }
+  .neon-border-green {
+    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.06), inset 0 0 10px rgba(16, 185, 129, 0.02);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+  }
+  .tech-grid {
+    background-size: 24px 24px;
+    background-image: 
+      linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  }
+  @keyframes loading-progress {
+    0% { width: 0%; }
+    100% { width: 100%; }
+  }
+  .animate-loading-bar {
+    animation: loading-progress 3s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+}

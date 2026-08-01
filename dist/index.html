@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MacroTrack</title>
+    <link rel="icon" type="image/png" href="./logo.png?v=2.5.5" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=2.5.5" />
+    <meta name="apple-mobile-web-app-title" content="MacroTrack" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#000000" />
+    <style>
+      body { margin: 0; font-family: system-ui, sans-serif; }
+    </style>
+  
+<script id="pwa-force-update">
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.getRegistrations().then(registrations => {
+      for (let registration of registrations) {
+        registration.update();
+      }
+    });
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!refreshing) {
+        refreshing = true;
+        window.location.reload();
+      }
+    });
+    if ('caches' in window) {
+      caches.keys().then(names => {
+        for (let name of names) {
+          if (!name.includes('v0.5.8')) {
+            caches.delete(name);
+          }
+        }
+      });
+    }
+  }
+</script>
+  <script type="module" crossorigin src="./assets/index-DsjFvgVL.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CO7i16MN.css">
+<link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body class="bg-white dark:bg-black text-slate-800 dark:text-slate-100 selection:bg-cyan-500 selection:text-white">
+    <div id="root"></div>
+  </body>
+</html>

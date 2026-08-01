@@ -1,0 +1,3 @@
+--- Auditing src/App.tsx ---
+Line 3534: ['bg-slate-50 missing dark:bg'] -> border border-slate-200 rounded-xl p-4 bg-slate-50/50 space-y-3.5 dark:border-slate-800
+Line 3546: ['border-slate-200 missing dark:border'] -> flex justify-between items-center bg-white dark:bg-black border border-slate-200/85 p-2.5 rounded-lg text-xs

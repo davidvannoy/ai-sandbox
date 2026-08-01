@@ -1,0 +1,110 @@
+--- Auditing src/App.tsx ---
+Line 1515: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black p-6 rounded-xl border border-slate-200/80 shadow-sm space-y-4
+Line 1589: ['border-slate-200 missing dark:border'] -> p-5 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm flex flex-col justify-between
+Line 1613: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black p-6 rounded-xl border border-slate-200/80 shadow-sm space-y-4
+Line 1635: ['text-slate-700 missing dark:text'] -> text-xs font-extrabold text-slate-700
+Line 1641: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col group relative
+Line 1670: ['text-slate-700 missing dark:text'] -> w-full bg-slate-55 border-b border-transparent focus:border-cyan-500 focus:outline-none p-1 text-xs font-medium text-slate-700 placeholder:text-slate-400
+Line 1807: ['border-slate-200 missing dark:border'] -> space-y-2 p-5 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm
+Line 1888: ['border-slate-200 missing dark:border'] -> p-5 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm relative overflow-hidden group
+Line 1906: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> flex items-center gap-2.5 p-2 bg-slate-50 border border-slate-200 rounded-lg hover:bg-slate-100 transition-all cursor-pointer
+Line 1913: ['text-slate-700 missing dark:text'] -> text-xs font-bold text-slate-700
+Line 1915: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> flex items-center gap-2.5 p-2 bg-slate-50 border border-slate-200 rounded-lg hover:bg-slate-100 transition-all cursor-pointer
+Line 1922: ['text-slate-700 missing dark:text'] -> text-xs font-bold text-slate-700
+Line 1924: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> flex items-center gap-2.5 p-2 bg-slate-50 border border-slate-200 rounded-lg hover:bg-slate-100 transition-all cursor-pointer
+Line 1931: ['text-slate-700 missing dark:text'] -> text-xs font-bold text-slate-700
+Line 1945: ['border-slate-200 missing dark:border'] -> p-5 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm relative overflow-hidden group
+Line 1968: ['text-slate-700 missing dark:text'] -> text-xs font-black text-slate-700
+Line 1972: ['text-slate-700 missing dark:text'] -> text-xs font-black text-slate-700
+Line 2196: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100 font-extrabold
+Line 2200: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> space-y-3.5 p-4 bg-slate-50 border border-slate-200 rounded-xl
+Line 2201: ['text-slate-700 missing dark:text'] -> block text-xs uppercase tracking-wider font-extrabold text-slate-700
+Line 2246: ['border-slate-200 missing dark:border'] -> pt-2.5 border-t border-slate-200/60 space-y-3
+Line 2258: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2.5 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2274: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2.5 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2289: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2.5 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2308: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2322: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2328: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> space-y-2.5 p-4 bg-slate-50 border border-slate-200 rounded-xl
+Line 2329: ['text-slate-700 missing dark:text'] -> text-xs uppercase tracking-wider font-extrabold text-slate-700
+Line 2339: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2348: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2357: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2366: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2375: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2384: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2423: ['text-slate-700 missing dark:text'] -> grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-slate-700
+Line 2424: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> flex items-center gap-2 p-2 bg-slate-50 border border-slate-200 rounded-lg hover:bg-slate-100 transition-all cursor-pointer
+Line 2437: ['bg-slate-50 missing dark:bg'] -> flex items-center gap-2 p-2 bg-slate-50 border border-slate-205 rounded-lg hover:bg-slate-100 transition-all cursor-pointer
+Line 2450: ['bg-slate-50 missing dark:bg'] -> flex items-center gap-2 p-2 bg-slate-50 border border-slate-205 rounded-lg hover:bg-slate-100 transition-all cursor-pointer
+Line 2486: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100 flex-1
+Line 2493: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100 w-24
+Line 2608: ['border-slate-200 missing dark:border'] -> flex border-b border-slate-200
+Line 2692: ['text-slate-700 missing dark:text'] -> text-sm font-black uppercase tracking-wider text-slate-700
+Line 2741: ['text-slate-700 missing dark:text'] -> text-sm font-black uppercase tracking-wider text-slate-700
+Line 2745: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> space-y-3 p-4 bg-slate-50 rounded-xl border border-slate-200
+Line 2749: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2754: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2758: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2762: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2766: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2770: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2774: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2783: ['border-slate-200 missing dark:border'] -> space-y-2 border border-slate-200 rounded-xl p-4 max-h-[300px] overflow-y-auto
+Line 2789: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> flex justify-between items-center bg-slate-50 p-2.5 rounded-lg border border-slate-200/80 text-xs
+Line 2813: ['text-slate-700 missing dark:text'] -> text-sm font-black uppercase tracking-wider text-slate-700
+Line 2817: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> space-y-3.5 p-4 bg-slate-50 rounded-xl border border-slate-200
+Line 2821: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2.5 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2825: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2.5 text-sm font-bold focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100
+Line 2839: ['border-slate-200 missing dark:border'] -> space-y-2 border border-slate-200 rounded-xl p-4 max-h-[300px] overflow-y-auto
+Line 2845: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> flex justify-between items-center bg-slate-50 p-3 rounded-lg border border-slate-200/80 text-xs
+Line 2868: ['text-slate-700 missing dark:text'] -> text-sm font-black uppercase tracking-wider text-slate-700
+Line 3016: ['text-slate-700 missing dark:text'] -> px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs rounded-lg uppercase tracking-wider transition-all
+Line 3041: ['border-slate-200 missing dark:border'] -> flex flex-col gap-4 bg-white dark:bg-black p-5 rounded-xl border border-slate-200/80 shadow-sm
+Line 3043: ['text-slate-700 missing dark:text'] -> text-sm font-black uppercase tracking-wider text-slate-700
+Line 3101: ['border-slate-200 missing dark:border'] -> p-5 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 relative overflow-hidden group
+Line 3119: ['border-slate-200 missing dark:border'] -> p-5 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 relative overflow-hidden group
+Line 3137: ['border-slate-200 missing dark:border'] -> p-5 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 relative overflow-hidden group
+Line 3155: ['border-slate-200 missing dark:border'] -> p-5 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 relative overflow-hidden group
+Line 3215: ['border-slate-200 missing dark:border'] -> p-6 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm space-y-4
+Line 3268: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 text-slate-800 dark:text-slate-100 h-24 resize-none placeholder:text-slate-400
+Line 3276: ['bg-slate-50 missing dark:bg'] -> relative group flex flex-col items-center justify-center border border-dashed border-slate-300 hover:border-cyan-500/40 rounded-lg p-4 bg-slate-50 transition-colors duration-200 cursor-pointer
+Line 3320: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3335: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3348: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3364: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3377: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3393: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3406: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3458: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-3 text-sm focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100 font-bold cursor-pointer transition-all shadow-sm
+Line 3520: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-base focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3534: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> border border-slate-200 rounded-xl p-4 bg-slate-50/50 space-y-3.5
+Line 3535: ['border-slate-200 missing dark:border'] -> flex justify-between items-center border-b border-slate-200 pb-2
+Line 3539: ['text-slate-700 missing dark:text'] -> text-[10px] bg-slate-200 text-slate-700 px-2 py-0.5 rounded font-extrabold uppercase
+Line 3546: ['border-slate-200 missing dark:border'] -> flex justify-between items-center bg-white dark:bg-black border border-slate-200/85 p-2.5 rounded-lg text-xs
+Line 3566: ['text-slate-700 missing dark:text'] -> text-[10px] font-bold uppercase tracking-wider text-slate-700
+Line 3594: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2.5 text-sm focus:outline-none focus:border-cyan-500 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 font-bold
+Line 3613: ['border-slate-200 missing dark:border'] -> p-6 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm space-y-4
+Line 3629: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-3
+Line 3639: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-cyan-500
+Line 3650: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-cyan-500
+Line 3660: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-cyan-500
+Line 3670: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-cyan-500
+Line 3680: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-cyan-500
+Line 3690: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-cyan-500
+Line 3700: ['border-slate-200 missing dark:border'] -> w-full bg-white dark:bg-black border border-slate-200 rounded-lg p-2 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-cyan-500
+Line 3739: ['bg-slate-50 missing dark:bg', 'border-slate-200 missing dark:border'] -> w-full text-left p-3.5 rounded-lg border border-slate-200 hover:border-cyan-300 bg-slate-50 hover:bg-slate-100/50 transition-all group flex justify-between items-center
+Line 3745: ['text-slate-700 missing dark:text'] -> text-sm font-bold text-slate-700 mt-1 flex flex-wrap gap-x-2.5
+Line 3775: ['border-slate-200 missing dark:border'] -> p-6 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm space-y-5
+Line 3824: ['border-slate-200 missing dark:border'] -> border-t border-slate-200 my-3
+Line 3930: ['border-slate-200 missing dark:border'] -> border-t border-slate-200 my-3
+Line 3968: ['border-slate-200 missing dark:border'] -> border-t border-slate-200 my-3
+Line 4046: ['border-slate-200 missing dark:border'] -> p-6 bg-white dark:bg-black rounded-xl border border-slate-200/80 shadow-sm flex flex-col space-y-4
+Line 4081: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 px-2 py-0.5 rounded text-orange-700
+Line 4082: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 px-2 py-0.5 rounded text-emerald-700
+Line 4083: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 px-2 py-0.5 rounded text-cyan-700
+Line 4084: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 px-2 py-0.5 rounded text-pink-700
+Line 4086: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 px-2 py-0.5 rounded text-red-700
+Line 4089: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black border border-slate-200 px-2 py-0.5 rounded text-amber-700
+Line 4162: ['border-slate-200 missing dark:border'] -> bg-white dark:bg-black rounded-2xl border border-slate-200 shadow-2xl p-6 max-w-sm w-full space-y-4
+Line 4178: ['text-slate-700 missing dark:text'] -> px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-xs rounded-lg uppercase tracking-wider transition-all
